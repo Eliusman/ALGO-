@@ -3,10 +3,10 @@ category: musica
 description: Neo Surf, de GENER8ION y la cantante Danielle Balbuena (070
   Shake), nos lleva a una Atenas imaginada en 2034. Un videoclip de
   Romain Gavras que invita a reflexionar sobre el futuro...
-modalImg: "https://i.ibb.co/9mJ6dss4/IMG-20261126-110537.jpg"
+modalImg: "https://i.ibb.co/rG6mXhK3/Balbuena.jpg"
 pubDate: 2026-11-26
 title: "Neo Surf: música y futuro de la mano de GENER8ION y la cantante
-  Danielle Balbuena"
+Danielle Balbuena"
 videoUrl: "https://youtu.be/saIN0h_r7ws"
 ---
 
