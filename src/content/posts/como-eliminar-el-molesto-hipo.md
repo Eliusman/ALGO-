@@ -2,7 +2,7 @@
 title: "Cómo eliminar el molesto hipo"
 description: "El método de la bolsa para quitar el hipo de forma rápida. Explicación sencilla, precauciones importantes y un recuerdo de los dibujos de Pepe Pótamo."
 pubDate: 2026-12-01
-category: "curiosidades"
+category: "sabias"
 modalImg: "https://i.ibb.co/9HW1SmxM/Hipo.jpg"
 ---
 
