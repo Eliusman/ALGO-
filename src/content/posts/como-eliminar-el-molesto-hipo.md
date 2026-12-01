@@ -18,10 +18,10 @@ En definitiva, es importante que seáis conscientes de los posibles riesgos.
 Os quiero hablar del susodicho y molesto **hipo**.
 
 Siempre que he tenido hipo había oído un montón de métodos:  
-Que si te debían dar un buen susto. Otros que tragara saliva muy seguido.  
+Que si te debían dar un buen susto. Otros, que tragara saliva muy seguido.  
 Tal vez bebiendo un poco de agua a traguitos pequeños.  
-Y tantos otros que ahora no me vienen a la memoria, pero que estoy seguro de que vosotros conocéis alguno más, o quizá alguna variante de las que os he mencionado.
-A mí nunca me funcionó ninguno de ellos.
+Y alguno más, que ahora no me vienen a la memoria. Estoy seguro de que vosotros también tendréis vuestros métodos. Incluso alguna variante de las que os he mencionado.
+A mí nunca me funcionó ninguna propuesta de las mencionadas anteriormente.
 
 Una vez situados en contexto, y dicho que seáis conscientes de lo que hacéis bajo vuestra responsabilidad, os voy a comentar cómo lo elimino yo cuando tengo ese hipo que no hay manera de que se vaya.
 
