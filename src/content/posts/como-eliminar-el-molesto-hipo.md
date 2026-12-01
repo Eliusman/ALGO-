@@ -59,9 +59,9 @@ Y es que cada vez que me viene a la mente la palabra hipo, me acuerdo de unos si
 Se llamaba *El Show de Pepe Pótamo*.
 
 Y aunque fue creado en la década de los años 60, yo lo veía en la de los años 70.  
-Y sé que me acuerdo porque recuerdo esos capítulos de dibujos animados y los relaciono con el hipo.
+Recuerdo esos capítulos de dibujos animados y los relaciono con el hipo.Es algo casi automático.
 
-Es porque el hipopótamo de estos dibujos tenía un singular “poder”:  
+Será porque el hipopótamo de estos dibujos tenía un singular “poder”:  
 Cuando tenía problemas, lo solucionaba con su característico “Hipo aullido huracanado”.
 
 Eran unos dibujos muy simples, pero ese fuerte soplido le daba ese “plus” que se te queda grabado en la memoria, sin saber bien bien el porqué.
