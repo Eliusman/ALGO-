@@ -33,7 +33,7 @@ Lo que se debe hacer es adaptar la bolsa a tu rostro (nariz y boca) y simplement
 En un minuto o menos, habrá desaparecido tu molesto y continuado hipo.  
 Aunque fuera uno de esos tan intensos que tienes y que tardan una eternidad en desaparecer.
 
-No es magia, es simplemente química dentro de tu cuerpo.
+No es magia, es simplemente química dentro de nuestro cuerpo.
 
 ### ¿Por qué funciona?
 
