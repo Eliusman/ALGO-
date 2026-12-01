@@ -9,7 +9,7 @@ modalImg: "https://i.ibb.co/9HW1SmxM/Hipo.jpg"
 **Cómo eliminar el molesto hipo**
 
 Esta vez no sé realmente deciros cómo descubrí lo que hoy os traigo por estos lares.  
-Tal es así que ahora me doy cuenta de que hasta puede ser algo peligroso de la manera que lo hago.
+Tal es así, que ahora me doy cuenta de que hasta puede ser algo peligroso de la manera que lo hago.
 
 Pero no voy a ser yo el que os recomiende una práctica que os pueda perjudicar.  
 Simplemente os voy a contar cómo lo hago yo. Con esto no quiero decir que esté bien hecho, ni que os invite a hacerlo de esta manera.  
