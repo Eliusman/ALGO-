@@ -31,7 +31,10 @@ En el primer caso sería visual y en el segundo sería auditivo.
 
 Pero en ambos casos veríamos los cambios significativos debido a nuestra evolución mezclada con el paso inexorable del tiempo.
 
-Hoy os traigo una **voz de leyenda**.
+Sin embargo, otras cantantes perduran en tus gustos por más años que pasen.
+Éste es el caso de hoy.
+
+Os traigo una **voz de leyenda**.
 
 Y aunque eran un dúo, yo me quiero centrar en la voz femenina del dúo:
 
