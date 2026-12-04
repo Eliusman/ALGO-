@@ -44,7 +44,7 @@ Estadounidense de nacimiento, de pequeña fue apuntada a la banda músical de su
 
 Hasta que he ido a documentarme para escribir este artículo, desconocía que tocaba la batería, siendo una de las mejores **bateristas** de todos los tiempos en su género.
 
-Lo extraordinario es que, mientras cantaba la canción con una sincronía perfecta acompañaba su voz con los sonidos de la batería, que ella misma tocaba.
+Lo extraordinario es que, mientras cantaba la canción con una sincronía perfecta, acompañaba su voz con los sonidos de la batería que ella misma tocaba.
 
 Junto a su hermano Richard formó el dúo **The Carpenters**.
 
