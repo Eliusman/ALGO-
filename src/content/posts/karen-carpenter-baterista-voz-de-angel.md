@@ -81,7 +81,7 @@ Agradecimientos a ambos canales de YouTube por los aportes musicales.
 
 ▶ [Escuchar "Sing" en castellano en YouTube](https://youtu.be/XGi99CM8R4o)
 
-Eterna, Karen Anne Carpenter.
+**Eterna, Karen Anne Carpenter**.
 
 ¡Salud!
 
