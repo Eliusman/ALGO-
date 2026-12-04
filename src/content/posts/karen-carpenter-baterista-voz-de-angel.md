@@ -1,7 +1,7 @@
 ---
 title: "La Baterista con voz de ángel: Karen Carpenter"
 description: "Karen Carpenter, la baterista con voz de ángel de The Carpenters: su pasión por la batería, su legado y la mítica Close to you..."
-pubDate: 2026-12-01
+pubDate: 2026-12-04
 category: "estrellas"
 modalImg: "https://img.youtube.com/vi/NpQRsXrduc8/hqdefault.jpg"
 videoUrl: "https://youtu.be/NpQRsXrduc8"
