@@ -29,7 +29,7 @@ De la misma forma en que ponemos una proyección fotográfica desde que nacemos 
 
 En el primer caso sería visual y en el segundo sería auditivo.
 
-Pero en ambos casos veríamos los cambios significativos debido a nuestra evolución mezclada con el paso inexorable del tiempo.
+Pero en ambos casos veríamos los cambios debido a nuestra evolución mezclada con el paso inexorable del tiempo.
 
 Sin embargo, otras cantantes perduran en tus gustos por más años que pasen.
 Éste es el caso de hoy.
