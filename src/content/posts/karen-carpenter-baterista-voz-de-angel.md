@@ -15,7 +15,7 @@ Tu propia evolución personal hace que canciones que antes parecían las más im
 
 Sin más. Un buen día, vuelves a escuchar esa melodía y, aunque es la misma, tú no.
 
-Y simultáneamente se van incorporando otras a su vez, que antes no te hacían "ni fu ni fa".
+Y simultáneamente se van incorporando otras a su vez, que antes no te hacían **"ni fu ni fa"**.
 
 Son esas nuevas las que ahora vuelves a escuchar más de una vez.
 
