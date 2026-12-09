@@ -1,7 +1,7 @@
 ---
 title: "Patrick Watson: la música que rompe el molde"
 description: "Patrick Watson y su Adventures in Your Own Backyard, grabada en la Casa Seminario de México: una puesta en escena que rompe el molde de lo convencional..."
-pubDate: 2026-12-08
+pubDate: 2026-12-09
 category: "musica"
 modalImg: "https://img.youtube.com/vi/hMWQXCNrhgI/hqdefault.jpg"
 videoUrl: "https://youtu.be/hMWQXCNrhgI"
