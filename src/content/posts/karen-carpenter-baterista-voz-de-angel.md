@@ -1,5 +1,5 @@
 ---
-title: "La Baterista con voz de ángel: Karen Carpenter"
+title: "La Baterista con voz de Ángel: Karen Carpenter"
 description: "Karen Carpenter, la baterista con voz de ángel de The Carpenters: su pasión por la batería, su legado y la mítica **Close to you**..."
 pubDate: 2026-12-04
 category: "estrellas"
