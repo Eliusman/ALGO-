@@ -33,7 +33,7 @@ El número es el de siempre con el 93 delante (prefijo de Barcelona).
 
 Bien, parece ser que la mayoría de las llamadas entrantes me han pedido que pusiera algo de Navidad.
 
-Jeje, aunque yo era reacio a hacerlo y, como aquí decido yo, por ahora (pero siempre tengo en cuenta vuestras peticiones), voy a poner algo intermedio.
+Jeje, aunque yo era reacio a hacerlo y, como aquí decido yo por ahora, (pero siempre tengo en cuenta vuestras peticiones), voy a poner algo intermedio.
 
 Ni **Mariah Carey**, ni algo que no sea nada navideño.
 
