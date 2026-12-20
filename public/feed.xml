@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Algo + que Música y Radio</title>
+    <link>https://eliusman.github.io/ALGO-/</link>
+    <description>Un espacio personal de música, vivencias, ciencia al estilo Sagan y reflexiones íntimas.</description>
+    <language>es-es</language>
+    <atom:link href="https://eliusman.github.io/ALGO-/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <!-- Artículo: En Nochebuena, miremos al cielo -->
+    <item>
+      <title><![CDATA[En Nochebuena, miremos al cielo]]></title>
+      <link>https://eliusman.github.io/ALGO-/posts/en-nochebuena-miremos-al-cielo/</link>
+      <guid>https://eliusman.github.io/ALGO-/posts/en-nochebuena-miremos-al-cielo/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[La superluna de Nochebuena 2026: la luna llena más cercana en un 24 de diciembre desde 1787. Qué va a pasar de verdad y por qué es especial.]]></description>
+    </item>
+
+  </channel>
+</rss>
