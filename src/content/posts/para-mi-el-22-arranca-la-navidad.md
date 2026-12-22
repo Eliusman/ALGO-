@@ -28,7 +28,7 @@ Y sobre todo, ¿dónde están?
 
 Otra de las frases era, y es:
 
-"La verdad es que lo he vendido todo por ventanilla"
+**"La verdad es que lo he vendido todo por ventanilla"**
 
 Y lo dicen casi siempre, asomados por la ventanilla de la administración de turno.
 
