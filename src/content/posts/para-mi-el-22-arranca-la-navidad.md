@@ -1,6 +1,6 @@
 ---
 title: "Para mí, el 22 arranca la Navidad"
-description: "Para mí la Navidad arranca el 22, con el sorteo: los niños cantando por la tele, las frases hechas de cada año y las dos veces que el Gordo me rozó..."
+description: "Para mí la Navidad arranca el 22, con el sorteo: los niños cantando por la tele, las frases hechas de cada año y las dos veces que el premio me rozó..."
 pubDate: 2026-12-22
 category: "lugares"
 modalImg: "https://i.ibb.co/Z6BhT8vh/Sorteo-de-navidad.png"
