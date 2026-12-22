@@ -7,8 +7,6 @@ modalImg:
 "https://i.ibb.co/Z6BhT8vh/Sorteo-de-navidad.png" 
 ---
 
-# Para mí, el 22 arranca la Navidad
-
 Para mí, **el 22 de diciembre arranca la Navidad**.
 
 Creo que sería allá por 1975, o quizá por 1976. Qué más da, año más, año menos.
