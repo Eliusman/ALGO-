@@ -58,7 +58,7 @@ Fue el premio íntegro, comprado y repartido entre los clientes.
 
 Fue en 2021, con el número **19.517**.
 
-Las dos veces que me "rozó" el premio, que son las mencionadas, no tuve la suerte de hacerme con ningún boleto.
+Las dos veces que me **"rozó"** el premio, que son las mencionadas, pero no tuve la suerte de hacerme con ningún boleto.
 
 Así que me despido de todos vosotr@s con la última y tercera frase **"topicona"** que se suele soltar al terminar el sorteo y quedarte sin premio:
 
