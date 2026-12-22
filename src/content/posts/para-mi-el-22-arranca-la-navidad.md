@@ -22,7 +22,7 @@ La respuesta siempre era:
 
 "Me va a servir para **tapar agujeros**"
 
-Y yo, ingenio de mí, me preguntaba: ¿de qué agujeros habla? ¿Cómo son?
+Y yo, ingenuo de mí, me preguntaba: ¿de qué agujeros habla? ¿Cómo son?
 
 Y sobre todo, ¿dónde están?
 
@@ -60,7 +60,7 @@ Fue en 2021, con el número **19.517**.
 
 Las dos veces que me "rozó" el premio, que son las mencionadas, no tuve la suerte de hacerme con ningún boleto.
 
-Así que me despido de todos vosotr@s con la última y tercera frase "topicona" que se suele soltar al terminar el sorteo y quedarte sin premio:
+Así que me despido de todos vosotr@s con la última y tercera frase **"topicona"** que se suele soltar al terminar el sorteo y quedarte sin premio:
 
 "Bueno, **lo importante es la salud**".
 
