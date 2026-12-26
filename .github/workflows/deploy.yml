@@ -1,0 +1,53 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Adaptar al dominio nuevo
+        run: |
+          grep -rlI -e 'eliusman.github.io' -e '/ALGO-/' astro.config.mjs src public | xargs -r sed -i 's#https://eliusman\.github\.io/ALGO-/#https://algomasquemusicayradio.com/#g; s#https://eliusman\.github\.io#https://algomasquemusicayradio.com#g; s#/ALGO-/#/#g'
+      - name: Install dependencies
+        run: npm install
+      - name: Build Astro
+        run: |
+          npm run build
+          touch ./dist/.nojekyll
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
