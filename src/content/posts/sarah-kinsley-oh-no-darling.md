@@ -1,6 +1,6 @@
 ---
 title: "Último artículo del año dentro de un videojuego: Sarah Kinsley"
-description: "Sarah Kinsley y su Oh No Darling!: un videoclip con la máquina de Zoltar y las recreativas de los años 80, y mi último artículo de 2026..."
+description: "Sarah Kinsley y su Oh No Darling!: un videoclip con la máquina de Zoltar y las recreativas de los años 80. Mi último artículo de 2026..."
 pubDate: 2026-12-30
 category: "sinpermiso"
 modalImg: "https://img.youtube.com/vi/L56YYQYkPnM/hqdefault.jpg"
