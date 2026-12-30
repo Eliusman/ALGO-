@@ -75,6 +75,10 @@ Si te gustan los videoclips fuera de lo convencional, mira también [Patrick Wat
 
 ▶ [Ver "Oh No Darling!" en YouTube](https://youtu.be/L56YYQYkPnM)
 
+Os dejo también una **grabación orquestal de la misma canción**, una forma diferente de disfrutar de este tema y descubrir cómo suena con una interpretación instrumental de conjunto.
+
+▶ [Escuchar la versión orquestal de "Oh No Darling!"](https://youtu.be/4zywDddV6TQ?=SPIHnD5ovrZ3CWi4)
+
 ¡Ah! Dos cosas finales. Primera, que el blog ya tiene dominio propio: **algomasquemusicayradio.com**. Y eso me hace mucha ilusión deciroslo en el día de hoy.
 
 Y segunda, y más importante: desearos un feliz 2027, ya que no creo que nos veamos hasta entrado el nuevo año.
