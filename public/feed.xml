@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Algo + que Música y Radio</title>
+    <link>https://algomasquemusicayradio.com/</link>
+    <description>Un espacio personal de música, vivencias, ciencia al estilo Sagan y reflexiones íntimas.</description>
+    <language>es-es</language>
+    <atom:link href="https://algomasquemusicayradio.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <!-- Artículo: Último artículo del año dentro de un videojuego: Sarah Kinsley -->
+    <item>
+      <title><![CDATA[Último artículo del año dentro de un videojuego: Sarah Kinsley]]></title>
+      <link>https://algomasquemusicayradio.com/posts/sarah-kinsley-oh-no-darling/</link>
+      <guid>https://algomasquemusicayradio.com/posts/sarah-kinsley-oh-no-darling/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Sarah Kinsley y su Oh No Darling!: un videoclip con la máquina de Zoltar y las recreativas de los 80, y mi último artículo de 2026.]]></description>
+    </item>
+
+  </channel>
+</rss>
